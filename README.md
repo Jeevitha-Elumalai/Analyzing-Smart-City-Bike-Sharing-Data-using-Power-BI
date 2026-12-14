@@ -8,20 +8,29 @@ The work covers data import, Power Query preparation, data modelling, DAX measur
 
 ### Main fields
 
-  Field                     Description
-  ------------------------- --------------------------------
-  `number`                  Station number
-  `name`                    Station name
-  `address`                 Station address
-  `position`                Latitude and longitude pair
-  `banking`                 Banking availability indicator
-  `bonus`                   Bonus station indicator
-  `status`                  OPEN/CLOSED station status
-  `Contract Name`           City or contract label
-  `Bike Stands`             Total station capacity
-  `Available Bike Stands`   Recorded empty stands
-  `Available Bikes`         Recorded bicycles available
-  `Last Update`             Last recorded update timestamp
+1.Number - Station Number
+
+2.Name   - Station Name
+
+3.Address - Station address
+
+4.Position - Latitude and Longitude
+
+5.Banking - Banking availability indicator
+
+6.Bonus - Bonus station indicator
+
+7.Status - OPEN/CLOSED station status
+
+8.Contract Name - City or contract label
+
+9.Bike Stands - Total station capacity
+
+10.Available Bike Stands - Recorded empty stands
+
+11.Availabel Bikes - Recorded bicycles available
+
+12.Last update - Last recorded update timestamp
 
 ## Project Objectives
 
@@ -86,19 +95,27 @@ These measures support overall KPIs, city and station comparisons, availability 
 
 The following figures describe the data.
 
-  Indicator                                      Observed value
-  -------------------------------------------- ----------------
-  Station records                                         2,856
-  City/contract labels                                       25
-  OPEN records                                    2,650 (92.8%)
-  CLOSED records                                     206 (7.2%)
-  Sum of Bike Stands                                     57,203
-  Sum of Available Bikes                                 19,646
-  Sum of Available Bike Stands                           32,118
-  Available bikes divided by listed capacity              34.3%
-  Capacity reconciliation exceptions              1,283 (44.9%)
+  Station records - 2,856
+  
+  City/contract labels - 25
+  
+  OPEN records - 2,650 (92.8%)
+
+  CLOSED records - 206 (7.2%)
+
+  Sum of Bike Stands - 57,203
+  
+  Sum of Available Bikes - 19,646
+  
+  Sum of Available Bike Stands - 32,118
+  
+  Available bikes divided by listed capacity - 34.3%
+  
+  Capacity reconciliation exceptions - 1,283 (44.9%)
 
 Lyon (448 records), Toulouse (431) and Bruxelles-Capitale (357) have the largest record counts.
+
+Dashboard:
 
 <img width="606" height="337" alt="image" src="https://github.com/user-attachments/assets/4d875863-f3d1-4bca-9ce5-ad0b6b1f0fa0" />
 
